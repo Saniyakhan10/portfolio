@@ -1,0 +1,300 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Your Portfolio</title>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: "Poppins", sans-serif;
+        }
+        
+        body {
+            background: linear-gradient(135deg, #f9f3ff, #ffe4f2);
+            color: #333;
+            overflow-x: hidden;
+        }
+        
+        header {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 25px 10%;
+            background: rgba(255, 255, 255, 0.6);
+            backdrop-filter: blur(10px);
+            border-bottom: 2px solid rgba(255, 255, 255, 0.3);
+            position: sticky;
+            top: 0;
+            z-index: 100;
+        }
+        
+        header h1 {
+            font-size: 26px;
+            background: linear-gradient(90deg, #ff7dd1, #8a65ff);
+            -webkit-background-clip: text;
+            color: transparent;
+        }
+        
+        nav a {
+            margin: 0 15px;
+            text-decoration: none;
+            color: #555;
+            font-weight: 500;
+            transition: 0.3s;
+        }
+        
+        nav a:hover {
+            color: #8a65ff;
+        }
+        
+        .hero {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            padding: 80px 10%;
+            flex-wrap: wrap;
+        }
+        
+        .hero-text {
+            max-width: 500px;
+        }
+        
+        .hero-text h2 {
+            font-size: 40px;
+            font-weight: 800;
+            background: linear-gradient(90deg, #ff7dd1, #8a65ff);
+            -webkit-background-clip: text;
+            color: transparent;
+        }
+        
+        .hero-text p {
+            margin: 15px 0;
+            font-size: 16px;
+            color: #555;
+        }
+        
+        .btn {
+            display: inline-block;
+            padding: 12px 25px;
+            background: linear-gradient(90deg, #ff7dd1, #8a65ff);
+            color: #fff;
+            border-radius: 30px;
+            text-decoration: none;
+            font-weight: 600;
+            transition: 0.3s;
+        }
+        
+        .btn:hover {
+            transform: scale(1.05);
+            box-shadow: 0 0 15px rgba(255, 125, 209, 0.6);
+        }
+        
+        .hero-img {
+            width: 250px;
+            height: 250px;
+            border-radius: 50%;
+            overflow: hidden;
+            border: 5px solid white;
+            box-shadow: 0 0 30px rgba(138, 101, 255, 0.4);
+            animation: float 4s ease-in-out infinite;
+        }
+        
+        @keyframes float {
+            0%,
+            100% {
+                transform: translateY(0);
+            }
+            50% {
+                transform: translateY(-12px);
+            }
+        }
+        
+        .hero-img img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+        }
+        /* Skills section */
+        
+        .skills {
+            text-align: center;
+            margin: 80px 0 40px;
+        }
+        
+        .skills h3 {
+            font-size: 28px;
+            margin-bottom: 20px;
+            color: #8a65ff;
+        }
+        
+        .skill-box {
+            display: flex;
+            justify-content: center;
+            flex-wrap: wrap;
+            gap: 15px;
+        }
+        
+        .skill {
+            background: white;
+            padding: 10px 18px;
+            border-radius: 30px;
+            box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+            font-weight: 600;
+            color: #555;
+            transition: 0.3s;
+        }
+        
+        .skill:hover {
+            background: linear-gradient(90deg, #ff7dd1, #8a65ff);
+            color: white;
+            transform: translateY(-3px);
+        }
+        /* Projects section */
+        
+        .projects {
+            text-align: center;
+            padding: 60px 10%;
+        }
+        
+        .projects h3 {
+            font-size: 28px;
+            color: #8a65ff;
+            margin-bottom: 30px;
+        }
+        
+        .project-list {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 25px;
+        }
+        
+        .project {
+            background: white;
+            border-radius: 20px;
+            box-shadow: 0 10px 20px rgba(0, 0, 0, 0.1);
+            padding: 20px;
+            transition: 0.3s;
+        }
+        
+        .project:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 8px 20px rgba(255, 125, 209, 0.3);
+        }
+        
+        .project h4 {
+            color: #8a65ff;
+            margin-bottom: 8px;
+        }
+        
+        .contact {
+            text-align: center;
+            padding: 60px 10%;
+        }
+        
+        .contact h3 {
+            font-size: 28px;
+            margin-bottom: 15px;
+            color: #8a65ff;
+        }
+        
+        .social-icons a {
+            color: #8a65ff;
+            font-size: 22px;
+            margin: 10px;
+            transition: 0.3s;
+        }
+        
+        .social-icons a:hover {
+            color: #ff7dd1;
+            transform: scale(1.2);
+        }
+        
+        footer {
+            text-align: center;
+            padding: 20px;
+            background: rgba(255, 255, 255, 0.6);
+            color: #777;
+            font-size: 14px;
+            margin-top: 30px;
+        }
+    </style>
+</head>
+
+<body>
+
+    <header>
+        <h1>Your Name</h1>
+        <nav>
+            <a href="#about">About</a>
+            <a href="#skills">Skills</a>
+            <a href="#projects">Projects</a>
+            <a href="#contact">Contact</a>
+        </nav>
+    </header>
+
+    <section class="hero">
+        <div class="hero-text">
+            <h2>Hi, I'm <span style="color:#8a65ff;">Your Name</span> 👋</h2>
+            <p>A passionate BCA student and aspiring Web Developer who loves to design creative and beautiful websites using HTML, CSS, and JavaScript.</p>
+            <a href="#projects" class="btn">See My Work</a>
+        </div>
+        <div class="hero-img">
+            <!-- Apni image ka naam yahan lagao -->
+            <img src="myphoto.jpg" alt="Your Photo">
+        </div>
+    </section>
+
+    <section class="skills" id="skills">
+        <h3>My Skills</h3>
+        <div class="skill-box">
+            <div class="skill">HTML</div>
+            <div class="skill">CSS</div>
+            <div class="skill">JavaScript</div>
+            <div class="skill">Java</div>
+            <div class="skill">Git & GitHub</div>
+            <div class="skill">VS Code</div>
+        </div>
+    </section>
+
+    <section class="projects" id="projects">
+        <h3>My Projects</h3>
+        <div class="project-list">
+            <div class="project">
+                <h4>Ninja Studio</h4>
+                <p>Music website made using HTML & CSS with a cool UI.</p>
+            </div>
+            <div class="project">
+                <h4>Floral Fantasi</h4>
+                <p>Flower-themed landing page created for design practice.</p>
+            </div>
+            <div class="project">
+                <h4>Portfolio Website</h4>
+                <p>Personal responsive portfolio made for showcasing my skills.</p>
+            </div>
+        </div>
+    </section>
+
+    <section class="contact" id="contact">
+        <h3>Get in Touch</h3>
+        <p>Feel free to connect with me on my social media!</p>
+        <div class="social-icons">
+            <a href="#"><i class="fab fa-github"></i></a>
+            <a href="#"><i class="fab fa-linkedin"></i></a>
+            <a href="#"><i class="fab fa-instagram"></i></a>
+        </div>
+    </section>
+
+    <footer>
+        © 2025 Your Name | Made with 💖 using HTML & CSS
+    </footer>
+
+</body>
+
+</html>

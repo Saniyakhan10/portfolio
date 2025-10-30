@@ -1,0 +1,356 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portfolio</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: "Poppins", sans-serif;
+        }
+        
+        nav {
+            background: rgba(255, 255, 255, 0.6);
+            backdrop-filter: blur(10px);
+            display: flex;
+            justify-content: space-between;
+            height: 85px;
+            border-bottom: 2px solid rgba(255, 255, 255, 0.3);
+        }
+        
+        body {
+            background: linear-gradient(135deg, #f9f3ff, #ffe4f2);
+            color: #333;
+        }
+        
+        .div1 {
+            position: relative;
+            left: 10%;
+            top: 25px;
+        }
+        
+        .div1 h2 {
+            background: linear-gradient(90deg, #ff7dd1, #8a65ff);
+            color: transparent;
+            -webkit-background-clip: text;
+            font-size: 30px;
+        }
+        
+        .div2 {
+            position: relative;
+            right: 10%;
+            top: 30px;
+        }
+        
+        .div2 a {
+            text-decoration: none;
+            padding: 20px;
+            font-weight: 500;
+            font-size: 18px;
+            color: grey;
+            transition: 0.3s;
+            cursor: pointer;
+        }
+        
+        .div2 a:hover {
+            color: #8a65ff;
+        }
+        
+        .parent {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            padding: 80px 10%;
+            flex-wrap: wrap;
+        }
+        
+        .parent1 h2 {
+            font-size: 40px;
+            font-weight: 800;
+            background: linear-gradient(90deg, #ff7dd1, #8a65ff);
+            color: transparent;
+            -webkit-background-clip: text;
+        }
+        
+        .parent1 {
+            max-width: 500px;
+        }
+        
+        .parent1 p {
+            margin: 15px 0;
+            color: grey;
+            font-size: 18px;
+        }
+        
+        .parent1 button {
+            display: inline-block;
+            padding: 14px 25px;
+            background: linear-gradient(90deg, #ff7dd1, #8a65ff);
+            border: none;
+            margin-top: 10px;
+            border-radius: 20px;
+            color: white;
+            font-weight: 600;
+            transition: 0.3s;
+        }
+        
+        .parent1 button:hover {
+            transform: scale(1.05);
+            box-shadow: 0 0 15px rgba(255, 125, 209, 0.6);
+        }
+        
+        .parent2 {
+            position: relative;
+        }
+        
+        .parent2::before {
+            content: "";
+            background: radial-gradient(circle at 30% 30%, #ffb3e6, #d1c4ff);
+            position: absolute;
+            top: 30px;
+            left: 50%;
+            z-index: -1;
+            width: 350px;
+            height: 350px;
+            border-radius: 50%;
+            transform: translateX(-50%);
+            filter: blur(40px);
+        }
+        
+        .parent2 img {
+            width: 300px;
+            height: 300px;
+            object-fit: cover;
+            border-radius: 50%;
+            border: 1px solid white;
+            box-shadow: 0 0 30px rgba(138, 101, 255, 0.4);
+            animation: float 4s ease-in-out infinite;
+        }
+        
+        @keyframes float {
+            0%,
+            100% {
+                transform: translateY(0);
+            }
+            50% {
+                transform: translateY(-17px);
+            }
+        }
+        
+        .parent3 {
+            text-align: center;
+            margin: 80px 0 40px;
+        }
+        
+        .parent3 h3 {
+            color: #8a65ff;
+            margin-bottom: 25px;
+            font-size: 28px;
+            font-weight: 800;
+        }
+        
+        .parent4 {
+            display: flex;
+            justify-content: center;
+            gap: 15px;
+            flex-wrap: wrap;
+        }
+        
+        .skills {
+            background: white;
+            padding: 12px 18px;
+            border-radius: 30px;
+            font-weight: 600;
+            color: #555;
+            box-shadow: 0 0 8px rgba(0, 0, 0, 0.1);
+            transition: 0.3s;
+            cursor: pointer;
+        }
+        
+        .skills:hover {
+            box-shadow: 0 0 15px rgba(255, 125, 209, 0.3);
+            background: linear-gradient(90deg, #ff7dd1, #8a65ff);
+            transform: translateY(-5px);
+            color: white;
+        }
+        
+        .parent5 {
+            text-align: center;
+            padding: 60px 10%;
+        }
+        
+        .parent5 h3 {
+            font-size: 28px;
+            color: #8a65ff;
+            margin-bottom: 30px;
+        }
+        
+        .parent6 {
+            display: grid;
+            grid-template-columns: 1fr 1fr 1fr;
+            gap: 15px;
+        }
+        
+        .parent7 {
+            background: white;
+            border-radius: 20px;
+            box-shadow: 0 0 20px rgba(0, 0, 0, 0.1);
+            padding: 20px;
+            transition: 0.3s;
+        }
+        
+        .parent7 h4 {
+            color: #8a65ff;
+            margin-bottom: 8px;
+        }
+        
+        .parent6 a {
+            text-decoration: none;
+            color: black;
+        }
+        
+        .parent7:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 0 20px rgba(255, 125, 209, 0.3);
+        }
+        
+        .parent8 {
+            text-align: center;
+            padding: 50px 10%;
+        }
+        
+        .parent8 h3 {
+            color: #8a65ff;
+            margin-bottom: 15px;
+            font-weight: 800;
+            font-size: 25px;
+        }
+        
+        .parent8 p {
+            margin-bottom: 9px;
+            font-size: 17px;
+        }
+        
+        .parent9 {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 10px;
+            font-size: 21px;
+            color: #8a65ff;
+            margin-bottom: 10px;
+            cursor: pointer;
+        }
+        
+        .parent9 i:hover {
+            color: #ff7dd1;
+            transform: scale(1.2);
+        }
+        
+        .parent9 a {
+            text-decoration: none;
+            color: #8a65ff;
+        }
+        
+        footer {
+            height: 58px;
+            background: rgba(255, 255, 255, 0.6);
+            margin: 0;
+            padding: 0;
+        }
+        
+        footer p {
+            text-align: center;
+            padding: 20px;
+            color: #777;
+            font-size: 16px;
+            margin-top: 30px;
+        }
+    </style>
+</head>
+
+<body>
+    <nav>
+        <div class="div1">
+            <h2>Saniya khan</h2>
+        </div>
+        <div class="div2">
+            <a href="">About</a>
+            <a href="">Skills</a>
+            <a href="">Project</a>
+            <a href="">Contact</a>
+        </div>
+    </nav>
+    <div class="parent">
+        <div class="parent1">
+            <h2>Hi, I'm <span style="color:#8a65ff;">Saniya Khan</span> 👋</h2>
+
+            <p>A passionate BCA student and aspiring Web Developer who loves to design creative and beautiful websites using HTML, CSS, and JavaScript</p>
+
+            <button>See My Work</button>
+
+        </div>
+        <div class="parent2">
+            <img src=" img1.png" alt="profile "></div>
+    </div>
+    <div class="parent3">
+        <h3>My Skills</h3>
+        <div class="parent4">
+            <div class="skills">HTML</div>
+            <div class="skills">CSS</div>
+            <div class="skills">JavaScript</div>
+            <div class="skills"> Java</div>
+            <div class="skills">Git & GitHub</div>
+            <div class="skills">VS Code</div>
+        </div>
+    </div>
+    <div class="parent5">
+        <h3>My Projects</h3>
+        <div class="parent6">
+            <div>
+                <a href="https://saniyakhan10.github.io/Ninja-Stdio-Project/" target="_blank">
+                    <div class="parent7">
+                        <h4>Ninja Studio</h4>
+                        <p>Music website made using HTML & CSS with a cool UI.</p>
+                    </div>
+                </a>
+            </div>
+            <div>
+                <a href="https://saniyakhan10.github.io/GlowUp-webpage/" target="_blank">
+                    <div class="parent7">
+                        <h4>GlowUp</h4>
+                        <p>Created a GlowUp webpage using HTML and CSS to showcase modern, responsive, and visually appealing web design skills.</p>
+                    </div>
+                </a>
+            </div>
+            <div>
+                <a href="https://saniyakhan10.github.io/poject-9/" target="_blank">
+                    <div class="parent7">
+                        <h4>Floral Fantasi</h4>
+                        <p>Flower-themed landing page created for design practice.</p>
+                    </div>
+                </a>
+            </div>
+        </div>
+    </div>
+    <div class="parent8">
+        <h3>Get in Touch</h3>
+        <p>Feel free to connect with me on spcial media!</p>
+        <div class="parent9">
+            <a href="https://github.com/Saniyakhan10" target="_blank"><i class="fa-brands fa-github"></i></a>
+            <a href="https://www.instagram.com/_saniya_khan801/" target="_blank"><i class="fa-brands fa-instagram"></i></a>
+            <a href="https://www.linkedin.com/in/saniya-khan-996759367/" target="_blank"><i class="fa-brands fa-linkedin"></i></a>
+        </div>
+    </div>
+    <footer>
+        <p>&copy 2025 Saniya Khan</p>
+    </footer>
+
+</body>
+
+</html>
